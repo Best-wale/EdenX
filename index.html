@@ -1,0 +1,942 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eden X - Transforming Small Businesses into Leading Brands</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#5D5CDE',
+                        'primary-dark': '#4845B8',
+                        'primary-light': '#8B89F0',
+                        'gray-50': '#F9FAFB',
+                        'gray-900': '#111827'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif']
+                    },
+                    backgroundImage: {
+                        'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
+                        'gradient-conic': 'conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))',
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'glow': 'glow 2s ease-in-out infinite alternate',
+                        'slide-up': 'slideUp 0.5s ease-out',
+                        'fade-in': 'fadeIn 0.8s ease-out',
+                        'scale-in': 'scaleIn 0.5s ease-out',
+                        'shimmer': 'shimmer 2s linear infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-20px)' },
+                        },
+                        glow: {
+                            '0%': { boxShadow: '0 0 5px #5D5CDE, 0 0 10px #5D5CDE, 0 0 15px #5D5CDE' },
+                            '100%': { boxShadow: '0 0 10px #5D5CDE, 0 0 20px #5D5CDE, 0 0 30px #5D5CDE' },
+                        },
+                        slideUp: {
+                            '0%': { transform: 'translateY(100px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' },
+                        },
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        scaleIn: {
+                            '0%': { transform: 'scale(0.8)', opacity: '0' },
+                            '100%': { transform: 'scale(1)', opacity: '1' },
+                        },
+                        shimmer: {
+                            '0%': { transform: 'translateX(-100%)' },
+                            '100%': { transform: 'translateX(100%)' },
+                        },
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body class="font-sans antialiased bg-white dark:bg-gray-900 text-gray-900 dark:text-white">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-white/95 dark:bg-gray-900/95 backdrop-blur-sm border-b border-gray-200 dark:border-gray-700 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <div class="text-2xl font-bold text-primary">Eden X</div>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#home" class="nav-link text-gray-700 dark:text-gray-300 hover:text-primary transition-colors">Home</a>
+                        <a href="#about" class="nav-link text-gray-700 dark:text-gray-300 hover:text-primary transition-colors">About</a>
+                        <a href="#services" class="nav-link text-gray-700 dark:text-gray-300 hover:text-primary transition-colors">Services</a>
+                        <a href="#portfolio" class="nav-link text-gray-700 dark:text-gray-300 hover:text-primary transition-colors">Portfolio</a>
+                        <a href="#blog" class="nav-link text-gray-700 dark:text-gray-300 hover:text-primary transition-colors">Blog</a>
+                        <a href="#contact" class="nav-link text-gray-700 dark:text-gray-300 hover:text-primary transition-colors">Contact</a>
+                    </div>
+                </div>
+                
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button class="mobile-menu-button p-2">
+                        <i class="fas fa-bars text-gray-700 dark:text-gray-300"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile Navigation -->
+        <div class="mobile-menu hidden md:hidden bg-white dark:bg-gray-900 border-b border-gray-200 dark:border-gray-700">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="#home" class="block px-3 py-2 text-gray-700 dark:text-gray-300 hover:text-primary">Home</a>
+                <a href="#about" class="block px-3 py-2 text-gray-700 dark:text-gray-300 hover:text-primary">About</a>
+                <a href="#services" class="block px-3 py-2 text-gray-700 dark:text-gray-300 hover:text-primary">Services</a>
+                <a href="#portfolio" class="block px-3 py-2 text-gray-700 dark:text-gray-300 hover:text-primary">Portfolio</a>
+                <a href="#blog" class="block px-3 py-2 text-gray-700 dark:text-gray-300 hover:text-primary">Blog</a>
+                <a href="#contact" class="block px-3 py-2 text-gray-700 dark:text-gray-300 hover:text-primary">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-16 min-h-screen flex items-center relative overflow-hidden bg-gradient-to-br from-gray-50 via-white to-blue-50 dark:from-gray-900 dark:via-gray-800 dark:to-gray-900">
+        <!-- Animated background elements -->
+        <div class="absolute inset-0 overflow-hidden">
+            <div class="absolute -top-40 -right-40 w-80 h-80 bg-gradient-to-br from-primary/20 to-purple-500/20 rounded-full animate-float"></div>
+            <div class="absolute -bottom-40 -left-40 w-96 h-96 bg-gradient-to-tr from-blue-400/20 to-primary/20 rounded-full animate-float" style="animation-delay: -3s;"></div>
+            <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-64 h-64 bg-gradient-radial from-primary/10 to-transparent rounded-full animate-pulse"></div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 relative z-10">
+            <div class="text-center">
+                <div class="inline-block px-4 py-2 bg-primary/10 dark:bg-primary/20 text-primary rounded-full text-sm font-medium mb-6 animate-fade-in">
+                    ✨ Award-winning design agency
+                </div>
+                <h1 class="text-4xl sm:text-5xl lg:text-7xl font-black text-gray-900 dark:text-white mb-6 leading-tight">
+                    Transforming Small Businesses into 
+                    <span class="bg-gradient-to-r from-primary via-purple-500 to-primary-light bg-clip-text text-transparent animate-shimmer bg-300%">Leading Brands</span>
+                </h1>
+                <p class="text-xl sm:text-2xl text-gray-600 dark:text-gray-300 mb-12 max-w-4xl mx-auto leading-relaxed animate-fade-in" style="animation-delay: 0.2s;">
+                    We help businesses build powerful brand identities through creative design, strategic marketing, and innovative digital solutions that drive real results.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-6 justify-center animate-scale-in" style="animation-delay: 0.4s;">
+                    <button class="group relative bg-primary hover:bg-primary-dark text-white px-10 py-4 rounded-xl text-lg font-bold transition-all duration-300 hover:scale-105 hover:shadow-xl hover:shadow-primary/25 overflow-hidden">
+                        <span class="relative z-10">Get Started</span>
+                        <div class="absolute inset-0 bg-gradient-to-r from-primary-light to-primary transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left"></div>
+                    </button>
+                    <button class="group border-2 border-gray-300 dark:border-gray-600 text-gray-700 dark:text-gray-300 px-10 py-4 rounded-xl text-lg font-bold hover:border-primary hover:text-primary hover:bg-primary/5 hover:scale-105 transition-all duration-300 relative overflow-hidden">
+                        <span class="relative z-10 flex items-center">
+                            View Our Work
+                            <i class="fas fa-arrow-right ml-2 transform group-hover:translate-x-1 transition-transform duration-300"></i>
+                        </span>
+                    </button>
+                </div>
+                
+                <!-- Stats Section -->
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-8 mt-20 animate-slide-up" style="animation-delay: 0.6s;">
+                    <div class="text-center">
+                        <div class="text-3xl sm:text-4xl font-bold text-primary mb-2">150+</div>
+                        <div class="text-gray-600 dark:text-gray-400 text-sm uppercase tracking-wide">Projects Completed</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-3xl sm:text-4xl font-bold text-primary mb-2">98%</div>
+                        <div class="text-gray-600 dark:text-gray-400 text-sm uppercase tracking-wide">Client Satisfaction</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-3xl sm:text-4xl font-bold text-primary mb-2">5+</div>
+                        <div class="text-gray-600 dark:text-gray-400 text-sm uppercase tracking-wide">Years Experience</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Overview -->
+    <section class="py-20 bg-white dark:bg-gray-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 dark:text-white mb-4">Our Services</h2>
+                <p class="text-xl text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">
+                    Comprehensive solutions to elevate your brand and drive business growth
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="group bg-gradient-to-br from-white to-gray-50 dark:from-gray-800 dark:to-gray-900 p-8 rounded-2xl hover:shadow-2xl hover:shadow-primary/10 transition-all duration-500 hover:scale-105 border border-gray-100 dark:border-gray-700 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-primary/5 to-transparent rounded-full transform translate-x-8 -translate-y-8"></div>
+                    <div class="w-14 h-14 bg-gradient-to-br from-primary to-primary-dark text-white rounded-xl flex items-center justify-center mb-6 shadow-lg shadow-primary/25 group-hover:shadow-xl group-hover:shadow-primary/30 transition-shadow duration-300">
+                        <i class="fas fa-palette text-lg"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-4 group-hover:text-primary transition-colors duration-300">Graphic Design</h3>
+                    <p class="text-gray-600 dark:text-gray-300 leading-relaxed">Create stunning visual identities that capture your brand essence and resonate with your audience.</p>
+                    <div class="absolute bottom-4 right-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <i class="fas fa-arrow-right text-primary"></i>
+                    </div>
+                </div>
+                
+                <div class="group bg-gradient-to-br from-white to-gray-50 dark:from-gray-800 dark:to-gray-900 p-8 rounded-2xl hover:shadow-2xl hover:shadow-primary/10 transition-all duration-500 hover:scale-105 border border-gray-100 dark:border-gray-700 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-purple-500/5 to-transparent rounded-full transform translate-x-8 -translate-y-8"></div>
+                    <div class="w-14 h-14 bg-gradient-to-br from-purple-500 to-purple-600 text-white rounded-xl flex items-center justify-center mb-6 shadow-lg shadow-purple-500/25 group-hover:shadow-xl group-hover:shadow-purple-500/30 transition-shadow duration-300">
+                        <i class="fas fa-video text-lg"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-4 group-hover:text-purple-500 transition-colors duration-300">Motion Graphics</h3>
+                    <p class="text-gray-600 dark:text-gray-300 leading-relaxed">Bring your brand to life with engaging animations and dynamic visual storytelling.</p>
+                    <div class="absolute bottom-4 right-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <i class="fas fa-arrow-right text-purple-500"></i>
+                    </div>
+                </div>
+                
+                <div class="group bg-gradient-to-br from-white to-gray-50 dark:from-gray-800 dark:to-gray-900 p-8 rounded-2xl hover:shadow-2xl hover:shadow-primary/10 transition-all duration-500 hover:scale-105 border border-gray-100 dark:border-gray-700 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-blue-500/5 to-transparent rounded-full transform translate-x-8 -translate-y-8"></div>
+                    <div class="w-14 h-14 bg-gradient-to-br from-blue-500 to-blue-600 text-white rounded-xl flex items-center justify-center mb-6 shadow-lg shadow-blue-500/25 group-hover:shadow-xl group-hover:shadow-blue-500/30 transition-shadow duration-300">
+                        <i class="fas fa-pen-fancy text-lg"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-4 group-hover:text-blue-500 transition-colors duration-300">Copywriting</h3>
+                    <p class="text-gray-600 dark:text-gray-300 leading-relaxed">Craft compelling content that connects with your audience and drives action.</p>
+                    <div class="absolute bottom-4 right-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <i class="fas fa-arrow-right text-blue-500"></i>
+                    </div>
+                </div>
+                
+                <div class="group bg-gradient-to-br from-white to-gray-50 dark:from-gray-800 dark:to-gray-900 p-8 rounded-2xl hover:shadow-2xl hover:shadow-primary/10 transition-all duration-500 hover:scale-105 border border-gray-100 dark:border-gray-700 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-green-500/5 to-transparent rounded-full transform translate-x-8 -translate-y-8"></div>
+                    <div class="w-14 h-14 bg-gradient-to-br from-green-500 to-green-600 text-white rounded-xl flex items-center justify-center mb-6 shadow-lg shadow-green-500/25 group-hover:shadow-xl group-hover:shadow-green-500/30 transition-shadow duration-300">
+                        <i class="fas fa-laptop-code text-lg"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-4 group-hover:text-green-500 transition-colors duration-300">Web & UI/UX Design</h3>
+                    <p class="text-gray-600 dark:text-gray-300 leading-relaxed">Design beautiful, functional websites that provide exceptional user experiences.</p>
+                    <div class="absolute bottom-4 right-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <i class="fas fa-arrow-right text-green-500"></i>
+                    </div>
+                </div>
+                
+                <div class="group bg-gradient-to-br from-white to-gray-50 dark:from-gray-800 dark:to-gray-900 p-8 rounded-2xl hover:shadow-2xl hover:shadow-primary/10 transition-all duration-500 hover:scale-105 border border-gray-100 dark:border-gray-700 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-pink-500/5 to-transparent rounded-full transform translate-x-8 -translate-y-8"></div>
+                    <div class="w-14 h-14 bg-gradient-to-br from-pink-500 to-pink-600 text-white rounded-xl flex items-center justify-center mb-6 shadow-lg shadow-pink-500/25 group-hover:shadow-xl group-hover:shadow-pink-500/30 transition-shadow duration-300">
+                        <i class="fas fa-hashtag text-lg"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-4 group-hover:text-pink-500 transition-colors duration-300">Social Media Management</h3>
+                    <p class="text-gray-600 dark:text-gray-300 leading-relaxed">Build and manage your social presence with strategic content and community engagement.</p>
+                    <div class="absolute bottom-4 right-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <i class="fas fa-arrow-right text-pink-500"></i>
+                    </div>
+                </div>
+                
+                <div class="group bg-gradient-to-br from-white to-gray-50 dark:from-gray-800 dark:to-gray-900 p-8 rounded-2xl hover:shadow-2xl hover:shadow-primary/10 transition-all duration-500 hover:scale-105 border border-gray-100 dark:border-gray-700 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-orange-500/5 to-transparent rounded-full transform translate-x-8 -translate-y-8"></div>
+                    <div class="w-14 h-14 bg-gradient-to-br from-orange-500 to-orange-600 text-white rounded-xl flex items-center justify-center mb-6 shadow-lg shadow-orange-500/25 group-hover:shadow-xl group-hover:shadow-orange-500/30 transition-shadow duration-300">
+                        <i class="fas fa-bullhorn text-lg"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-4 group-hover:text-orange-500 transition-colors duration-300">Advertisement</h3>
+                    <p class="text-gray-600 dark:text-gray-300 leading-relaxed">Create impactful advertising campaigns that reach your target audience effectively.</p>
+                    <div class="absolute bottom-4 right-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <i class="fas fa-arrow-right text-orange-500"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Projects -->
+    <section class="py-20 bg-gray-50 dark:bg-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 dark:text-white mb-4">Featured Projects</h2>
+                <p class="text-xl text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">
+                    See how we've helped businesses transform their brand presence
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white dark:bg-gray-900 rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="h-48 bg-gradient-to-br from-blue-400 to-purple-500"></div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-900 dark:text-white mb-2">TechStart Branding</h3>
+                        <p class="text-gray-600 dark:text-gray-300 mb-4">Complete brand identity for a tech startup including logo, website, and marketing materials.</p>
+                        <div class="flex items-center text-primary">
+                            <span class="text-sm font-medium">View Project</span>
+                            <i class="fas fa-arrow-right ml-2"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white dark:bg-gray-900 rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="h-48 bg-gradient-to-br from-green-400 to-blue-500"></div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-900 dark:text-white mb-2">EcoLife Campaign</h3>
+                        <p class="text-gray-600 dark:text-gray-300 mb-4">Sustainable living brand with motion graphics and social media strategy.</p>
+                        <div class="flex items-center text-primary">
+                            <span class="text-sm font-medium">View Project</span>
+                            <i class="fas fa-arrow-right ml-2"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white dark:bg-gray-900 rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="h-48 bg-gradient-to-br from-pink-400 to-red-500"></div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-900 dark:text-white mb-2">FoodieApp UI/UX</h3>
+                        <p class="text-gray-600 dark:text-gray-300 mb-4">Mobile app design for a food delivery service with intuitive user experience.</p>
+                        <div class="flex items-center text-primary">
+                            <span class="text-sm font-medium">View Project</span>
+                            <i class="fas fa-arrow-right ml-2"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white dark:bg-gray-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 dark:text-white mb-6">About Eden X</h2>
+                    <p class="text-lg text-gray-600 dark:text-gray-300 mb-6">
+                        Founded with a mission to help small businesses compete with industry leaders, Eden X combines creative excellence with strategic thinking to deliver transformative brand experiences.
+                    </p>
+                    <p class="text-lg text-gray-600 dark:text-gray-300 mb-8">
+                        Our team of designers, developers, and strategists work collaboratively to create solutions that not only look great but drive real business results.
+                    </p>
+                    
+                    <div class="grid grid-cols-2 gap-6">
+                        <div>
+                            <div class="text-3xl font-bold text-primary mb-2">150+</div>
+                            <div class="text-gray-600 dark:text-gray-300">Projects Completed</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl font-bold text-primary mb-2">98%</div>
+                            <div class="text-gray-600 dark:text-gray-300">Client Satisfaction</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-gradient-to-br from-primary to-purple-600 rounded-2xl h-96"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Detail -->
+    <section id="services" class="py-20 bg-gray-50 dark:bg-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 dark:text-white mb-4">Service Packages</h2>
+                <p class="text-xl text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">
+                    Choose the perfect package to kickstart your brand transformation
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white dark:bg-gray-900 p-8 rounded-xl shadow-lg">
+                    <div class="text-center mb-8">
+                        <h3 class="text-2xl font-bold text-gray-900 dark:text-white mb-4">Starter Branding Pack</h3>
+                        <div class="text-4xl font-bold text-primary mb-2">$1,299</div>
+                        <p class="text-gray-600 dark:text-gray-300">Perfect for new businesses</p>
+                    </div>
+                    
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-primary mr-3"></i>
+                            <span class="text-gray-700 dark:text-gray-300">Logo Design</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-primary mr-3"></i>
+                            <span class="text-gray-700 dark:text-gray-300">Brand Guidelines</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-primary mr-3"></i>
+                            <span class="text-gray-700 dark:text-gray-300">Business Card Design</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-primary mr-3"></i>
+                            <span class="text-gray-700 dark:text-gray-300">Letterhead Design</span>
+                        </li>
+                    </ul>
+                    
+                    <button class="w-full bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 py-3 rounded-lg font-semibold hover:bg-primary hover:text-white transition-colors">
+                        Get Started
+                    </button>
+                </div>
+                
+                <div class="bg-white dark:bg-gray-900 p-8 rounded-xl shadow-lg border-2 border-primary relative">
+                    <div class="absolute -top-4 left-1/2 transform -translate-x-1/2 bg-primary text-white px-4 py-1 rounded-full text-sm font-medium">
+                        Most Popular
+                    </div>
+                    
+                    <div class="text-center mb-8">
+                        <h3 class="text-2xl font-bold text-gray-900 dark:text-white mb-4">Marketing Pack</h3>
+                        <div class="text-4xl font-bold text-primary mb-2">$2,499</div>
+                        <p class="text-gray-600 dark:text-gray-300">Complete marketing solution</p>
+                    </div>
+                    
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-primary mr-3"></i>
+                            <span class="text-gray-700 dark:text-gray-300">Everything in Starter Pack</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-primary mr-3"></i>
+                            <span class="text-gray-700 dark:text-gray-300">Social Media Templates</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-primary mr-3"></i>
+                            <span class="text-gray-700 dark:text-gray-300">Motion Graphics Video</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-primary mr-3"></i>
+                            <span class="text-gray-700 dark:text-gray-300">Marketing Brochure</span>
+                        </li>
+                    </ul>
+                    
+                    <button class="w-full bg-primary text-white py-3 rounded-lg font-semibold hover:bg-primary-dark transition-colors">
+                        Get Started
+                    </button>
+                </div>
+                
+                <div class="bg-white dark:bg-gray-900 p-8 rounded-xl shadow-lg">
+                    <div class="text-center mb-8">
+                        <h3 class="text-2xl font-bold text-gray-900 dark:text-white mb-4">Web + Copy Pack</h3>
+                        <div class="text-4xl font-bold text-primary mb-2">$4,999</div>
+                        <p class="text-gray-600 dark:text-gray-300">Complete digital presence</p>
+                    </div>
+                    
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-primary mr-3"></i>
+                            <span class="text-gray-700 dark:text-gray-300">Everything in Marketing Pack</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-primary mr-3"></i>
+                            <span class="text-gray-700 dark:text-gray-300">Custom Website Design</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-primary mr-3"></i>
+                            <span class="text-gray-700 dark:text-gray-300">Professional Copywriting</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-primary mr-3"></i>
+                            <span class="text-gray-700 dark:text-gray-300">SEO Optimization</span>
+                        </li>
+                    </ul>
+                    
+                    <button class="w-full bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 py-3 rounded-lg font-semibold hover:bg-primary hover:text-white transition-colors">
+                        Get Started
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section id="portfolio" class="py-20 bg-white dark:bg-gray-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 dark:text-white mb-4">Our Portfolio</h2>
+                <p class="text-xl text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">
+                    Explore our diverse range of projects across different industries
+                </p>
+            </div>
+            
+            <!-- Filter Buttons -->
+            <div class="flex flex-wrap justify-center mb-12 gap-4">
+                <button class="filter-btn px-6 py-2 rounded-full bg-primary text-white" data-filter="all">All</button>
+                <button class="filter-btn px-6 py-2 rounded-full bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 hover:bg-primary hover:text-white transition-colors" data-filter="branding">Branding</button>
+                <button class="filter-btn px-6 py-2 rounded-full bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 hover:bg-primary hover:text-white transition-colors" data-filter="web">Web Design</button>
+                <button class="filter-btn px-6 py-2 rounded-full bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 hover:bg-primary hover:text-white transition-colors" data-filter="motion">Motion Graphics</button>
+            </div>
+            
+            <!-- Portfolio Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="portfolio-grid">
+                <div class="portfolio-item bg-gray-50 dark:bg-gray-800 rounded-xl overflow-hidden hover:shadow-lg transition-shadow" data-category="branding">
+                    <div class="h-48 bg-gradient-to-br from-orange-400 to-pink-500"></div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-900 dark:text-white mb-2">Restaurant Branding</h3>
+                        <p class="text-gray-600 dark:text-gray-300">Complete brand identity for upscale dining</p>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item bg-gray-50 dark:bg-gray-800 rounded-xl overflow-hidden hover:shadow-lg transition-shadow" data-category="web">
+                    <div class="h-48 bg-gradient-to-br from-blue-400 to-indigo-500"></div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-900 dark:text-white mb-2">E-commerce Platform</h3>
+                        <p class="text-gray-600 dark:text-gray-300">Modern online store with seamless UX</p>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item bg-gray-50 dark:bg-gray-800 rounded-xl overflow-hidden hover:shadow-lg transition-shadow" data-category="motion">
+                    <div class="h-48 bg-gradient-to-br from-purple-400 to-pink-500"></div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-900 dark:text-white mb-2">Product Launch Video</h3>
+                        <p class="text-gray-600 dark:text-gray-300">Animated explainer for tech product</p>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item bg-gray-50 dark:bg-gray-800 rounded-xl overflow-hidden hover:shadow-lg transition-shadow" data-category="branding">
+                    <div class="h-48 bg-gradient-to-br from-green-400 to-teal-500"></div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-900 dark:text-white mb-2">Fitness Brand Identity</h3>
+                        <p class="text-gray-600 dark:text-gray-300">Energetic brand for fitness studio</p>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item bg-gray-50 dark:bg-gray-800 rounded-xl overflow-hidden hover:shadow-lg transition-shadow" data-category="web">
+                    <div class="h-48 bg-gradient-to-br from-red-400 to-orange-500"></div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-900 dark:text-white mb-2">SaaS Dashboard</h3>
+                        <p class="text-gray-600 dark:text-gray-300">Clean interface for business analytics</p>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item bg-gray-50 dark:bg-gray-800 rounded-xl overflow-hidden hover:shadow-lg transition-shadow" data-category="motion">
+                    <div class="h-48 bg-gradient-to-br from-indigo-400 to-purple-500"></div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-900 dark:text-white mb-2">Brand Animation</h3>
+                        <p class="text-gray-600 dark:text-gray-300">Logo animation and motion identity</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20 bg-primary text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl sm:text-4xl font-bold mb-4">What Our Clients Say</h2>
+                <p class="text-xl opacity-90 max-w-2xl mx-auto">
+                    Don't just take our word for it - hear from businesses we've helped transform
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white/10 p-8 rounded-xl backdrop-blur-sm">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-user text-white"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold">Sarah Johnson</h4>
+                            <p class="text-sm opacity-75">CEO, TechStart</p>
+                        </div>
+                    </div>
+                    <p class="text-white/90">
+                        "Eden X completely transformed our brand. The attention to detail and creative vision exceeded our expectations. Our brand now truly reflects our values and resonates with our target audience."
+                    </p>
+                </div>
+                
+                <div class="bg-white/10 p-8 rounded-xl backdrop-blur-sm">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-user text-white"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold">Michael Chen</h4>
+                            <p class="text-sm opacity-75">Founder, EcoLife</p>
+                        </div>
+                    </div>
+                    <p class="text-white/90">
+                        "Working with Eden X was a game-changer for our sustainability brand. Their motion graphics and social media strategy helped us reach thousands of new customers and build a community around our mission."
+                    </p>
+                </div>
+                
+                <div class="bg-white/10 p-8 rounded-xl backdrop-blur-sm">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-user text-white"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold">Emma Rodriguez</h4>
+                            <p class="text-sm opacity-75">Owner, Bella Restaurant</p>
+                        </div>
+                    </div>
+                    <p class="text-white/90">
+                        "The branding package from Eden X elevated our restaurant's image completely. The new website and marketing materials have significantly increased our bookings and customer engagement."
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog -->
+    <section id="blog" class="py-20 bg-gray-50 dark:bg-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 dark:text-white mb-4">Latest Insights</h2>
+                <p class="text-xl text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">
+                    Stay updated with the latest trends in branding, design, and marketing
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <article class="bg-white dark:bg-gray-900 rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="h-48 bg-gradient-to-br from-blue-400 to-purple-500"></div>
+                    <div class="p-6">
+                        <div class="text-sm text-primary mb-2">Branding</div>
+                        <h3 class="text-xl font-semibold text-gray-900 dark:text-white mb-3">The Psychology of Color in Brand Identity</h3>
+                        <p class="text-gray-600 dark:text-gray-300 mb-4">Discover how color choices can influence customer perception and brand recognition.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-gray-500 dark:text-gray-400">March 15, 2024</span>
+                            <a href="#" class="text-primary hover:underline">Read More</a>
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="bg-white dark:bg-gray-900 rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="h-48 bg-gradient-to-br from-green-400 to-blue-500"></div>
+                    <div class="p-6">
+                        <div class="text-sm text-primary mb-2">Marketing</div>
+                        <h3 class="text-xl font-semibold text-gray-900 dark:text-white mb-3">Social Media Trends for Small Businesses</h3>
+                        <p class="text-gray-600 dark:text-gray-300 mb-4">Learn the latest social media strategies that drive engagement and growth.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-gray-500 dark:text-gray-400">March 10, 2024</span>
+                            <a href="#" class="text-primary hover:underline">Read More</a>
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="bg-white dark:bg-gray-900 rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="h-48 bg-gradient-to-br from-pink-400 to-red-500"></div>
+                    <div class="p-6">
+                        <div class="text-sm text-primary mb-2">Design</div>
+                        <h3 class="text-xl font-semibold text-gray-900 dark:text-white mb-3">Motion Graphics: Bringing Brands to Life</h3>
+                        <p class="text-gray-600 dark:text-gray-300 mb-4">Explore how animation can enhance your brand storytelling and engagement.</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-gray-500 dark:text-gray-400">March 5, 2024</span>
+                            <a href="#" class="text-primary hover:underline">Read More</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-20 bg-white dark:bg-gray-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 dark:text-white mb-4">Let's Start Your Project</h2>
+                <p class="text-xl text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">
+                    Ready to transform your brand? Get in touch and let's discuss how we can help your business grow.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <div>
+                    <form class="space-y-6">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">Name</label>
+                            <input type="text" class="w-full px-4 py-3 text-base border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary bg-white dark:bg-gray-800 text-gray-900 dark:text-white">
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">Email</label>
+                            <input type="email" class="w-full px-4 py-3 text-base border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary bg-white dark:bg-gray-800 text-gray-900 dark:text-white">
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">Project Type</label>
+                            <select class="w-full px-4 py-3 text-base border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary bg-white dark:bg-gray-800 text-gray-900 dark:text-white">
+                                <option>Select a service</option>
+                                <option>Starter Branding Pack</option>
+                                <option>Marketing Pack</option>
+                                <option>Web + Copy Pack</option>
+                                <option>Custom Project</option>
+                            </select>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">Message</label>
+                            <textarea rows="4" class="w-full px-4 py-3 text-base border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary bg-white dark:bg-gray-800 text-gray-900 dark:text-white" placeholder="Tell us about your project..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="w-full bg-primary hover:bg-primary-dark text-white py-3 px-6 rounded-lg text-lg font-semibold transition-colors">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+                
+                <div class="space-y-8">
+                    <div>
+                        <h3 class="text-2xl font-bold text-gray-900 dark:text-white mb-6">Get in Touch</h3>
+                        
+                        <div class="space-y-4">
+                            <div class="flex items-center">
+                                <div class="w-12 h-12 bg-primary text-white rounded-lg flex items-center justify-center mr-4">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div>
+                                    <div class="font-medium text-gray-900 dark:text-white">Address</div>
+                                    <div class="text-gray-600 dark:text-gray-300">123 Creative Street, Design City, DC 12345</div>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center">
+                                <div class="w-12 h-12 bg-primary text-white rounded-lg flex items-center justify-center mr-4">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <div>
+                                    <div class="font-medium text-gray-900 dark:text-white">Phone</div>
+                                    <div class="text-gray-600 dark:text-gray-300">+1 (555) 123-4567</div>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center">
+                                <div class="w-12 h-12 bg-primary text-white rounded-lg flex items-center justify-center mr-4">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div>
+                                    <div class="font-medium text-gray-900 dark:text-white">Email</div>
+                                    <div class="text-gray-600 dark:text-gray-300">hello@edenx.com</div>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center">
+                                <div class="w-12 h-12 bg-primary text-white rounded-lg flex items-center justify-center mr-4">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <div>
+                                    <div class="font-medium text-gray-900 dark:text-white">Business Hours</div>
+                                    <div class="text-gray-600 dark:text-gray-300">Mon - Fri: 9AM - 6PM</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h4 class="font-semibold text-gray-900 dark:text-white mb-4">Follow Us</h4>
+                        <div class="flex space-x-4">
+                            <a href="#" class="w-10 h-10 bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-300 rounded-lg flex items-center justify-center hover:bg-primary hover:text-white transition-colors">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-300 rounded-lg flex items-center justify-center hover:bg-primary hover:text-white transition-colors">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-300 rounded-lg flex items-center justify-center hover:bg-primary hover:text-white transition-colors">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-300 rounded-lg flex items-center justify-center hover:bg-primary hover:text-white transition-colors">
+                                <i class="fab fa-dribbble"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="py-16 bg-gray-50 dark:bg-gray-800">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h3 class="text-2xl font-bold text-gray-900 dark:text-white mb-4">Stay Updated</h3>
+            <p class="text-gray-600 dark:text-gray-300 mb-8">Subscribe to our newsletter for design tips, trends, and exclusive offers</p>
+            
+            <form class="flex flex-col sm:flex-row gap-4 max-w-md mx-auto">
+                <input type="email" placeholder="Enter your email" class="flex-1 px-4 py-3 text-base border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary bg-white dark:bg-gray-900 text-gray-900 dark:text-white">
+                <button type="submit" class="bg-primary hover:bg-primary-dark text-white px-6 py-3 rounded-lg font-semibold transition-colors">
+                    Subscribe
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="text-2xl font-bold text-primary mb-4">Eden X</div>
+                    <p class="text-gray-400 mb-4">Transforming small businesses into leading brands through creative design and strategic thinking.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Services</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">Graphic Design</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Motion Graphics</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Web Design</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Copywriting</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Social Media</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Company</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#about" class="hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="#portfolio" class="hover:text-white transition-colors">Portfolio</a></li>
+                        <li><a href="#blog" class="hover:text-white transition-colors">Blog</a></li>
+                        <li><a href="#contact" class="hover:text-white transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Resources</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">Design Templates</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Brand Guidelines</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Case Studies</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">FAQ</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 Eden X. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Dark mode support
+        if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            document.documentElement.classList.add('dark');
+        }
+        window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', event => {
+            if (event.matches) {
+                document.documentElement.classList.add('dark');
+            } else {
+                document.documentElement.classList.remove('dark');
+            }
+        });
+
+        // Mobile menu toggle
+        const mobileMenuButton = document.querySelector('.mobile-menu-button');
+        const mobileMenu = document.querySelector('.mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    // Close mobile menu if open
+                    mobileMenu.classList.add('hidden');
+                }
+            });
+        });
+
+        // Portfolio filter functionality
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const portfolioItems = document.querySelectorAll('.portfolio-item');
+
+        filterButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                const filter = button.getAttribute('data-filter');
+                
+                // Update active button
+                filterButtons.forEach(btn => {
+                    btn.classList.remove('bg-primary', 'text-white');
+                    btn.classList.add('bg-gray-100', 'dark:bg-gray-800', 'text-gray-700', 'dark:text-gray-300');
+                });
+                button.classList.remove('bg-gray-100', 'dark:bg-gray-800', 'text-gray-700', 'dark:text-gray-300');
+                button.classList.add('bg-primary', 'text-white');
+                
+                // Filter portfolio items
+                portfolioItems.forEach(item => {
+                    if (filter === 'all' || item.getAttribute('data-category') === filter) {
+                        item.style.display = 'block';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Form submission handler
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            // Create custom success message instead of using alert()
+            const successMessage = document.createElement('div');
+            successMessage.className = 'fixed top-4 right-4 bg-green-500 text-white px-6 py-3 rounded-lg shadow-lg z-50';
+            successMessage.textContent = 'Thank you! We\'ll be in touch soon.';
+            document.body.appendChild(successMessage);
+            
+            setTimeout(() => {
+                successMessage.remove();
+            }, 3000);
+            
+            // Reset form
+            this.reset();
+        });
+
+        // Newsletter form handler
+        document.querySelectorAll('form')[1].addEventListener('submit', function(e) {
+            e.preventDefault();
+            // Create custom success message
+            const successMessage = document.createElement('div');
+            successMessage.className = 'fixed top-4 right-4 bg-green-500 text-white px-6 py-3 rounded-lg shadow-lg z-50';
+            successMessage.textContent = 'Successfully subscribed to our newsletter!';
+            document.body.appendChild(successMessage);
+            
+            setTimeout(() => {
+                successMessage.remove();
+            }, 3000);
+            
+            // Reset form
+            this.reset();
+        });
+
+        // Add scroll effect to navigation
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 100) {
+                nav.classList.add('shadow-lg');
+            } else {
+                nav.classList.remove('shadow-lg');
+            }
+        });
+
+        // Animate elements on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe all sections for animations
+        document.querySelectorAll('section').forEach(section => {
+            section.style.opacity = '0';
+            section.style.transform = 'translateY(20px)';
+            section.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>
